@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+
+<header class="fixed top-0 left-0 w-full z-50 shadow-md bg-white">
+    
+    <div class="bg-[#071a2d] text-white text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center py-2 px-4 gap-2">
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="flex items-center gap-1">
+                    <span>📞</span>
+                    <span>+62 812-1000-5315</span>
+                </div>
+                <span>Jam Operasional: 09.00 - 21.00</span>
+            </div>
+
+            <div class="cursor-pointer flex items-center gap-2">
+                🌐 <span>ID</span>
+            </div>
+        </div>
+    </div>
+
+    <nav class="bg-white shadow">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
+            
+            <button id="menuToggle" class="md:hidden text-2xl">☰</button>
+
+            <ul id="menuList" class="hidden md:flex flex-col md:flex-row items-center gap-6 text-gray-700 font-medium absolute md:static top-full left-0 bg-white w-full md:w-auto py-4 md:py-0 shadow md:shadow-none">
+                <li><a href="index.html" class="font-semibold hover:text-blue-600">Beranda</a></li>
+                <li><a href="layanan.html" class="hover:text-blue-500">Layanan</a></li>
+                <li><a href="portopolio.html" class="hover:text-blue-500">Portofolio</a></li>
+                <li><a href="pembayaran.html" class="text-blue-500 hover:text-blue-500">Pembayaran</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+</header>
+
+<section class="my-40 text-center section-pad">
+    <h2 class="text-5xl text-gray-700 font-bold">Cara Membayar</h2>
+    <p class="my-5 text-lg text-gray-600">Metode pembayaran</p>
+</section>
+
+<section class="my-36 section-pad">
+    <h2 class="font-bold text-2xl mb-4">Pembayaran Online</h2>
+    <img src="https://www.makewebeasy.com/web/id/images/page/howtopayment/icon-payment-faspay@3x.png" alt="">
+    <p class="text-lg text-gray-600 mt-3">Kami menerima Internet Banking, Virtual Account, Kartu Kredit hingga Kredit Online.</p>
+    <div class="my-5">
+        <a href="" class="py-3 px-6 border-2 text-sky-500 font-bold border-sky-500 rounded-full hover:bg-gradient-to-r from-cyan-500 to-blue-500 transition duration-200 hover:text-white">
+            Lakukan Pembayaran
+        </a>
+    </div>
+</section>
+
+<footer class="bg-[#0b1b36] text-gray-300 pt-16 pb-6 section-pad">
+    
+  <div class="max-w-7xl mx-auto">
+    
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">Layanan MWE</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500">Website Gratis</a></li>
+          <li><a href="#" class="hover:text-blue-500">Paket Website</a></li>
+          <li><a href="#" class="hover:text-blue-500">Desain Website</a></li>
+          <li><a href="#" class="hover:text-blue-500">Google Workspace</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">MWE Support</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500">Panduan Membuat Website</a></li>
+          <li><a href="#" class="hover:text-blue-500">Konfirmasi Pembayaran</a></li>
+          <li><a href="#" class="hover:text-blue-500">Pembayaran Online</a></li>
+          <li><a href="#" class="hover:text-blue-500">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">Siapa Kami?</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500">Tentang Kami</a></li>
+          <li><a href="#" class="hover:text-blue-500">Hubungi Kami</a></li>
+          <li><a href="#" class="hover:text-blue-500">Facebook</a></li>
+          <li><a href="#" class="hover:text-blue-500">Instagram</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">Afiliasi Kami</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500">Clicknext Co., Ltd.</a></li>
+          <li><a href="#" class="hover:text-blue-500">SMS Marketing Service</a></li>
+          <li><a href="#" class="hover:text-blue-500">BMS Broadcasting</a></li>
+          <li><a href="#" class="hover:text-blue-500">VPS Hosting, VPS Server Service</a></li>
+        </ul>
+      </div>
+      
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-2">PT Klik Digital Nusantara</h4>
+        <p class="text-sm">Jam Operasional: 09.00 - 21.00</p>
+
+        <div class="mt-3">
+            <a href="https://wa.me/makewebeasy" class="inline-block bg-green-500 text-white font-semibold text-sm px-3 py-1 rounded-full hover:bg-green-600">WhatsApp</a>
+        </div>
+
+        <form class="flex mt-4">
+            <input type="email" placeholder="Email" class="w-full bg-white px-3 py-2 text-black rounded">
+            <button class="bg-blue-600 text-white px-3 py-2 hover:bg-blue-700">Kirim</button>
+        </form>
+      </div>
+    </div>
+
+    <hr class="border-gray-700 mb-6">
+
+   
+    <div class="flex flex-wrap gap-4 footer-logo-group mb-6">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/sme-awards.png" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/atsi_digital_icon.png" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/IEC_29110.png" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/iso_27001.png" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/ssl-encryption.png" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/dbd.png" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/depa.png" class="h-8 object-contain">
+    </div>
+
+    <hr class="text-gray-700">
+
+    <div class="text-center text-sm">
+        © Copyright PT Klik Digital Nusantara, 2018. All rights reserved.
+    </div>
+
+  </div>
+</footer>
+
+<script>
+    const btn = document.getElementById("menuToggle");
+    const menu = document.getElementById("menuList");
+
+    btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+    });
+</script>
+
+</body>
+</html>

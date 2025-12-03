@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toko Online</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+<header class="fixed top-0 left-0 w-full z-50 shadow-md">
+    
+    <div class="bg-[#071a2d] text-white text-xs sm:text-sm">
+        <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center py-2 px-4 gap-2">
+            <div class="flex flex-wrap justify-center gap-4">
+                <div class="flex items-center gap-1">
+                    <span>📞</span>
+                    <span>+62 812-1000-5315</span>
+                </div>
+                <span>Jam Operasional: 09.00 - 21.00</span>
+            </div>
+
+            <div class="cursor-pointer flex items-center gap-2">
+                🌐 <span>ID</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="bg-white shadow">
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-4 py-3">
+                
+            <!-- Mobile Menu Button -->
+            <button id="menuToggle" class="md:hidden text-2xl">☰</button>
+
+            <!-- Navigation Links -->
+            <ul id="menuList" class="hidden md:flex flex-col md:flex-row items-center gap-6 text-gray-700 font-medium absolute md:static top-full left-0 bg-white w-full md:w-auto py-4 md:py-0 shadow md:shadow-none">
+                <li><a href="index.html" class="font-semibold hover:text-blue-600">Beranda</a></li>
+                <li><a href="layanan.html" class="hover:text-blue-500">Layanan</a></li>
+                <li><a href="portopolio.html" class="text-blue-500 hover:text-blue-500">Portofolio</a></li>
+                <li><a href="pembayaran.html" class="hover:text-blue-500">Pembayaran</a></li>
+            </ul>
+
+        </div>
+    </nav>
+
+</header>
+
+    <!-- Hero Section -->
+    <section class="py-10 my-20 bg-white">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Portofolio</h1>
+            <p class="text-gray-600 text-lg">
+                Seluruh Website yang dibuat menggunakan <span class="text-blue-500">MakeWebEasy</span>
+            </p>
+        </div>
+    </section>
+
+    <!-- Tabs -->
+    <section class="bg-white border-b">
+        <div class="container mx-auto px-4">
+            <div class="flex justify-center gap-4 max-w-2xl mx-auto">
+                <button class="flex-1 py-4 font-semibold flex items-center justify-center text-gray-600 gap-2 hover:text-blue-500">
+                    <a href="portopolio.html">Didesain oleh MakeWebEasy</a>
+                   
+                </button>
+                <button class="flex-1 py-4 font-semibold text-blue-500 border-b-2 border-blue-500">
+                    <a href="portopoli-2.html">Didesain oleh Pelanggan</a>
+                    
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <section class="py-12">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-8">
+                <!-- Sidebar -->
+                <aside class="lg:w-64">
+                    <div class="bg-white rounded-lg shadow-sm p-6">
+                        <h3 class="text-xl font-bold mb-6">Kategori</h3>
+                        <ul class="space-y-2">
+                            <li>
+                                <a href="#" class="block px-4 py-2 bg-gradient-to-r from-blue-400 to-blue-600 text-white rounded-lg">
+                                    Semua
+                                </a>
+                            </li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Online Store</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Cosmetics</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Fashion</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Corporate Website</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Tour</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Resort and Hotel</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Food Business</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Health Business</a></li>
+                            <li><a href="#" class="block px-4 py-2 hover:bg-gray-100 rounded-lg transition">Education</a></li>
+                        </ul>
+                    </div>
+                </aside>
+
+                <!-- Portfolio Grid -->
+                <div class="flex-1">
+                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                        <!-- Portfolio Item -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl scale-100 hover:scale-105 transition duration-300">
+                            <div class="relative overflow-hidden">
+                                <img src="https://image.makewebeasy.net/makeweb/0/mwepublic/images/portfolio/Mehaba%20Large.png?v=202307171500" 
+                                     alt="Portfolio" 
+                                     class="w-full h-64 object-cover transform group-hover:scale-110 transition duration-300">
+                                
+                            </div>
+                            <div class="p-4">
+                                <p class="text-blue-500 font-semibold">www.mehaba.co.id</p>
+                            </div>
+                        </div>
+
+                        <!-- Portfolio Item -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl scale-100 hover:scale-105 transition duration-300">
+                            <div class="relative overflow-hidden">
+                                <img src="https://image.makewebeasy.net/makeweb/0/mwepublic/images/portfolio/Sigma%20Large.png?v=202307171500" 
+                                     alt="Portfolio" 
+                                     class="w-full h-64 object-cover transform">
+                                
+                            </div>
+                            <div class="p-4">
+                                <p class="text-blue-500 font-semibold">www.sigmacom.id</p>
+                            </div>
+                        </div>
+
+                        <!-- Portfolio Item -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl scale-100 hover:scale-105 transition duration-300">
+                            <div class="relative overflow-hidden">
+                                <img src="https://image.makewebeasy.net/makeweb/0/mwepublic/images/portfolio/Redevilshop%20Large.png?v=202307171500" 
+                                     alt="Portfolio" 
+                                     class="w-full h-64 object-cover transform ">
+                                
+                            </div>
+                            <div class="p-4">
+                                <p class="text-blue-500 font-semibold">www.redevilshop.com</p>
+                            </div>
+                        </div>
+
+                        <!-- Repeat for more items -->
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl scale-100 hover:scale-105 transition duration-300">
+                            <div class="relative overflow-hidden">
+                                <img src="https://image.makewebeasy.net/makeweb/0/mwepublic/images/portfolio/Unitedarmy%20Large.png?v=202307171500" 
+                                     alt="Portfolio" 
+                                     class="w-full h-64 object-cover transform ">
+                               
+                            </div>
+                            <div class="p-4">
+                                <p class="text-blue-500 font-semibold">www.unitedarmyfc.com</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl scale-100 hover:scale-105 transition duration-300">
+                            <div class="relative overflow-hidden">
+                                <img src="https://image.makewebeasy.net/makeweb/0/mwepublic/images/portfolio/www.gridarchitect.com_L.png?v=202307171500" 
+                                     alt="Portfolio" 
+                                     class="w-full h-64 object-cover transform">
+                                
+                            </div>
+                            <div class="p-4">
+                                <p class="text-blue-500 font-semibold">www.gridarchitect.com</p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white rounded-lg overflow-hidden shadow-md hover:shadow-xl scale-100 hover:scale-105 transition duration-300">
+                            <div class="relative overflow-hidden">
+                                <img src="https://image.makewebeasy.net/makeweb/0/mwepublic/images/portfolio/www.atdesignandprinting.com_L.png?v=202307171500" 
+                                     alt="Portfolio" 
+                                     class="w-full h-64 object-cover transform">
+                                
+                            </div>
+                            <div class="p-4">
+                                <p class="text-blue-500 font-semibold">www.atdesignandprinting.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="p-10">
+        <!-- Pagination -->
+                    <div class="text-center">
+                        
+                        <button class="px-4 py-2 border rounded-lg hover:bg-linear-to-r from-cyan-500 to-blue-500">1</button>
+                        <button class="px-4 py-2 border rounded-lg hover:bg-linear-to-r from-cyan-500 to-blue-500">2</button>
+                        <button class="px-4 py-2 border rounded-lg hover:bg-linear-to-r from-cyan-500 to-blue-500">3</button>
+                        <button class="px-4 py-2 border rounded-lg hover:bg-linear-to-r from-cyan-500 to-blue-500">4</button>
+                        <span>...</span>
+                        <button class="px-4 py-2 border rounded-lg hover:bg-linear-to-t from-sky-500 to-indigo-500">36</button>
+                        
+                    </div>
+    </section>
+
+    <!-- Footer -->
+  <footer class="bg-[#0b1b36] text-gray-300 pt-16 pb-6">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-12">
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">Layanan MWE</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Website Gratis</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Paket Website</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Desain Website</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Google Workspace</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">MWE Support</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Panduan Membuat Website</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Konfirmasi Pembayaran</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Pembayaran Online</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Kebijakan Privasi</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">Siapa Kami?</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Tentang Kami</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Hubungi Kami</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Facebook</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Instagram</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="text-lg font-semibold text-white mb-4">Afiliasi Kami</h4>
+        <ul class="space-y-2 text-sm">
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">Clicknext Co., Ltd.</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">SMS Marketing Service</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">BMS Broadcasting</a></li>
+          <li><a href="#" class="hover:text-blue-500 transition duration-150">VPS Hosting, VPS Server Service</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-span-2 md:col-span-1">
+        <div class="flex items-center mb-4">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-8 h-8 text-blue-500 mr-2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+            <span class="text-xl font-bold text-white">MakeWebEasy</span>
+        </div>
+        
+        <h4 class="text-lg font-semibold text-white mb-2">PT Klik Digital Nusantara</h4>
+        <ul class="space-y-1 text-sm mb-4">
+          <li><a href="tel:+6281210005315" class="hover:text-white transition duration-150">+62 812-1000-5315</a></li>
+          <li>Jam Operasional: 09.00 - 21.00</li>
+        </ul>
+
+        <div class="flex space-x-3 mb-4 text-xl">
+          <a href="#" class="hover:text-blue-500 transition duration-150"><i class="fab fa-facebook-f"></i></a> 
+          <a href="#" class="hover:text-blue-500 transition duration-150"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="hover:text-blue-500 transition duration-150"><i class="fab fa-youtube"></i></a>
+        </div>
+        
+        <div class="mb-6">
+            <a href="https://wa.me/makewebeasy" class="inline-block bg-green-500 text-white font-semibold text-sm px-3 py-1 rounded-full hover:bg-green-600">
+                <i class="fab fa-whatsapp mr-1"></i> @makewebeasy
+            </a>
+        </div>
+
+        <p class="text-sm mb-2">Daftar untuk menerima berita dari kami.</p>
+        <form class="flex">
+          <input type="email" placeholder="Email" class="w-full bg-white px-3 py-2 text-black border border-transparent focus:outline-none focus:ring-1 focus:ring-blue-500">
+          <button type="submit" class="bg-blue-600 text-white px-3 py-2 hover:bg-blue-700 transition duration-150 flex items-center justify-center">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+    
+    <hr class="border-gray-700 mb-6">
+
+    <div class="flex flex-col md:flex-row justify-between items-center">
+      
+      <div class="flex flex-wrap justify-center md:justify-start gap-4 mb-4 md:mb-0">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/sme-awards.png" alt="SME Awards" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/atsi_digital_icon.png" alt="ATSI" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/IEC_29110.png" alt="ISO/IEC 29110" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/iso_27001.png" alt="ISO 27001" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/ssl-encryption.png" alt="SECURE" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/ssl-encryption.png" alt="DBD" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/dbd.png" alt="DEPA" class="h-8 object-contain">
+        <img src="https://www.makewebeasy.com/web/id/images/footer-partner/depa.png" alt="E-Commerce Association" class="h-8 object-contain">
+      </div>
+    </div>
+
+    </div>
+
+  <div class="border-t border-gray-700 mt-6 pt-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center text-sm">
+            <span>© Copyright PT Klik Digital Nusantara, 2018. All rights reserved.</span>
+            <a href="#" class="hover:text-white transition duration-150">Kebijakan Pribadi</a>
+        </div>
+    </div>
+  </div>
+</footer>
+    
+<script>
+document.getElementById("menuToggle").addEventListener("click", function () {
+    var menu = document.getElementById("menuList");
+    menu.classList.toggle("hidden");
+});
+</script>
+
+
+</body>
+</html>
